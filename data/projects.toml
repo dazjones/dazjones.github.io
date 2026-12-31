@@ -1,0 +1,10 @@
+# Curated links to existing articles. Add project entries here as they are documented.
+[[items]]
+path = "/posts/thinkpad-wwan"
+label = "Hardware"
+[[items]]
+path = "/posts/taking-back-my-data"
+label = "Self-hosting"
+[[items]]
+path = "/posts/adding-an-icloud-calendar-to-thunderbird"
+label = "Software"

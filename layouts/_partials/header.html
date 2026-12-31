@@ -1,0 +1,10 @@
+<header class="site-header">
+  <a class="wordmark" href="{{ site.Home.RelPermalink }}" aria-label="Northstave home">
+    <span class="brand-mark" aria-hidden="true"></span><span>northstave</span>
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="{{ "projects/" | relURL }}"{{ if eq .Section "projects" }} aria-current="page"{{ end }}>Projects</a>
+    <a href="{{ "posts/" | relURL }}"{{ if eq .Section "posts" }} aria-current="page"{{ end }}>Field notes</a>
+    <a href="{{ "about/" | relURL }}"{{ if eq .RelPermalink ("about/" | relURL) }} aria-current="page"{{ end }}>About</a>
+  </nav>
+</header>

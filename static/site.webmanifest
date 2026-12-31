@@ -1,7 +1,7 @@
 {
-  "name": "NorthStave",
-  "short_name": "NorthStave",
-  "theme_color": "#ffffff",
-  "background_color": "#7c3aed",
+  "name": "Northstave",
+  "short_name": "Northstave",
+  "theme_color": "#f2f0e8",
+  "background_color": "#f2f0e8",
   "display": "standalone"
 }
