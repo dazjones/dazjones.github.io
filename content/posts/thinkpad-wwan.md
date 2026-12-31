@@ -5,7 +5,7 @@ description: "Last week I discovered a port cover which turns out is a SIM slot.
 tags: ["thinkpad","linux"]
 ---
 
-Earlier this year, I finally [picked up a ThinkPad X1 Carbon Gen 7](https://northstave.com/posts/behold-the-thinkpad/) to replace my dying Macbook Pro. Last week I discovered a port cover which turns out is a SIM slot. This got me excited.
+Earlier this year, I finally picked up a ThinkPad X1 Carbon Gen 7 to replace my dying Macbook Pro. Last week I discovered a port cover which turns out is a SIM slot. Exciting!
 
 I immediately wondered if just inserting a nano-SIM would give 4G but I couldn't find any trace of the harware anywhere within Linux. It turns out Lenovo is a bit of a tease here. Every single chassis has the physical tray, but only a handful are actually wired for it. If your machine is pre-wired for it then its classed as WWAN-Ready otherwise its a bit of a faff trying to run and route antenna wires around the screen assembly. A quick google and I realised the only way to tell was to open her up.
 
