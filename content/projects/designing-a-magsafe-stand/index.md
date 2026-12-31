@@ -3,6 +3,8 @@ title: "Designing a MagSafe stand"
 date: 2026-12-31
 draft: false
 description: "Designing and 3D printing a compact, Braun-inspired MagSafe charging stand in OpenSCAD."
+image: "magsafe-stand.webp"
+imageAlt: "Magsafe stand on my desk"
 tags:
   - 3D Printing
   - Design

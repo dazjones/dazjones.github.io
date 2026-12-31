@@ -2,16 +2,18 @@
 title: "Taking Back My Data: Why I Finally Quit the Cloud"
 date: 2026-03-03
 description: "For a long time, I didn't really think twice about where my files lived. It’s easy to let everything drift into 'the cloud' because it’s convenient. But lately, my perspective has shifted."
+image: "vinyl-collection.webp"
+imageAlt: "Vinyl records from my physical music collection"
 tags: ["privacy","self-hosting","analogue"]
 ---
 
-I used to just let my files drift into "the cloud" without a second thought. It was easy. It was convenient. But lately, things have changed for me. I’m honestly just fed up with the subscription model and the total lack of privacy. I don’t want to pay a monthly fee to rent my own photos for the rest of my life.
+I used to shovel my files into "the cloud" without a second thought. It was easy. It was convenient. But lately, things have changed for me. I don’t want to pay a monthly fee to rent my own photos for the rest of my life.
 
-So, I decided to [pull the plug](https://northstave.com/posts/localhost-what-happened-when-i-cancelled-everything/). I’ve moved my digital life back under my own roof.
+So, I decided to [pull the plug](https://northstave.com/posts/localhost-what-happened-when-i-cancelled-everything/). I’ve moved most of my digital life back under my own roof.
 
 Google Photos was the first big hurdle. I’ve archived everything onto external drives and switched to a much more intentional system. Now, I use Syncthing to move photos from my phone straight to my NAS and laptop.
 
-The tech is cool, but the best part is the curation. I don't have a bottomless pit of 10,000 messy images anymore. I spend a bit of time each month actually looking at what I’ve caught on camera. I’m ruthless. I bin the digital noise. This includes things like meter readings, old shopping lists, and random screenshots. I still have a safety net, though, because I use file versioning in Syncthing in case I delete something by mistake.
+I don't have a bottomless pit of 10,000 messy images anymore. I spend a bit of time each month actually looking at what I’ve caught on camera. I’m ruthless. I bin the digital noise. This includes things like meter readings, old shopping lists, and random screenshots. I still have a safety net, though, because I use file versioning in Syncthing in case I delete something by mistake.
 
 Google Drive was next. My files physically live on my laptop, and everything stays synced to my NAS.
 

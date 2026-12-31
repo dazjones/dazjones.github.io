@@ -2,6 +2,8 @@
 title: "ThinkPad X1 Carbon WWAN"
 date: 2026-04-26
 description: "Last week I discovered a port cover which turns out is a SIM slot. This got me excited."
+image: "thinkpad-x1-carbon.webp"
+imageAlt: "ThinkPad X1 Carbon Gen 7 running Debian on my desk"
 tags: ["thinkpad","linux"]
 ---
 
