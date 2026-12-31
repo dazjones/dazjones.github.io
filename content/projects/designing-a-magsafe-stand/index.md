@@ -41,6 +41,12 @@ I'm enjoying the process of designing objects around my own requirements, partic
 >}}
 
 {{< figure
+    src="nstv-ms01-product-shot.webp"
+    alt="NSTV/MS01 MagSafe charging stand with Northstave branding"
+    caption="NSTV/MS01 — AI-generated product visualisation based on the finished prototype."
+>}}
+
+{{< figure
     src="magsafe-stand.webp"
     alt="The finished white MagSafe stand with the MeshCore enclosure behind it"
     caption="The finished stand on my desk, alongside the MeshCore enclosure that inspired its design."
