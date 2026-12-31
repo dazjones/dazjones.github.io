@@ -2,12 +2,14 @@ baseURL = "https://northstave.com/"
 title = "northstave"
 locale = "en-GB"
 enableRobotsTXT = true
-copyright = "Copyright © 2026, Northstave."
+copyright = "© Northstave."
 
 [params]
   author = "Darren Jones"
   description = "Things I make. Things I learn."
   favicon = "favicon.ico"
+  license = "CC BY-NC-SA 4.0"
+  licenseURL = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
 
 [related]
   includeNewer = true
