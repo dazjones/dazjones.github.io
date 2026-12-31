@@ -7,7 +7,7 @@
     <language>en-GB</language>
     {{ with .OutputFormats.Get "rss" }}<atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml" />{{ end }}
     {{ $pages := .RegularPages }}
-    {{ if .IsHome }}{{ $pages = where site.RegularPages "Section" "posts" }}{{ end }}
+    {{ if .IsHome }}{{ $pages = where site.RegularPages "Section" "in" (slice "posts" "projects") }}{{ end }}
     {{ range $pages }}
     <item>
       <title>{{ .Title }}</title>
