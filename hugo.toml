@@ -1,5 +1,5 @@
 baseURL = "https://northstave.com/"
-title = "Northstave"
+title = "northstave"
 locale = "en-GB"
 enableRobotsTXT = true
 copyright = "Copyright © 2026, Northstave."

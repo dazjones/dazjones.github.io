@@ -37,3 +37,9 @@ I'm enjoying the process of designing objects around my own requirements, partic
     alt="Front, rear and side views of the MagSafe stand"
     caption="CAD renders of the MagSafe stand."
 >}}
+
+{{< figure
+    src="magsafe-stand.webp"
+    alt="The finished white MagSafe stand with the MeshCore enclosure behind it"
+    caption="The finished stand on my desk, alongside the MeshCore enclosure that inspired its design."
+>}}
