@@ -22,7 +22,7 @@ Apple handles synchronisation across my devices, but importantly I maintain my o
 
 I've taken a similar approach to media. We're a household of iPhone users, so Apple One makes sense for us. Apple Music and Apple TV are both excellent services and we get good use out of them.
 
-I haven't stopped [buying physical media](/posts/you-will-own-nothing-and-be-happy/), though. I still buy CDs, DVDs and Blu-rays of the things I regularly listen to and watch. Streaming gives me access to far more than I'd ever want to own, and there's little sense in buying everything I might only listen to or watch once. I enjoy discovering things I may not have otherwise discovered otherwise.
+I haven't stopped buying physical media, though. I still buy CDs, DVDs and Blu-rays of the things I regularly listen to and watch. Streaming gives me access to far more than I'd ever want to own, and there's little sense in buying everything I might only listen to or watch once. I enjoy discovering things I may not have otherwise discovered otherwise.
 
 If we cancelled those subscriptions tomorrow, yes I would lose that opportunity of discovery, but I'd still own the stuff I care about.
 
