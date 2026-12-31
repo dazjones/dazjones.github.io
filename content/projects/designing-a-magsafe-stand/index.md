@@ -33,7 +33,7 @@ The finished stand is compact, stable and fits neatly into my existing desk setu
 I'm enjoying the process of designing objects around my own requirements, particularly as I'm starting to develop a consistent design language across these smaller projects. There's something satisfying about having a collection of useful, everyday objects that you've made yourself.
 
 {{< figure
-    src="magsafe-stand-renders.png"
+    src="magsafe-stand-renders.webp"
     alt="Front, rear and side views of the MagSafe stand"
     caption="CAD renders of the MagSafe stand."
 >}}
