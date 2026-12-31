@@ -17,8 +17,8 @@ To set up a local version of the blog for development or contributions, follow t
 
 1. **Clone the repository:**
    ```sh
-   git clone ssh://git@git.tower.northstave.com/darren/northstave.com.git
-   cd northstave.com
+   git clone ssh://github.com/dazjones/dazjones.github.io
+   cd dazjones.github.io
    git submodule update -i
    ```
 2. **Install dependencies:**

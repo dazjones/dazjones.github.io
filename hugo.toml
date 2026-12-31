@@ -1,6 +1,6 @@
 # Base URL used when generating links to your pages
 # Set to the URL for your site
-baseURL = "https://northstave.com"
+baseURL = 'https://northstave.com'
 
 theme = 'hugo-bearblog'
 
@@ -8,10 +8,12 @@ theme = 'hugo-bearblog'
 title = "NorthStave"
 author = "Darren Jones"
 copyright = "Copyright © 2026, NorthStave."
-languageCode = "en-GB"
+locale = "en-GB"
 
 # Generate a nice robots.txt for SEO
 enableRobotsTXT = true
+disableKinds = ["taxonomy"]
+ignoreErrors = ["error-disable-taxonomy"]
 
 [related]
   includeNewer = true
@@ -30,8 +32,6 @@ enableRobotsTXT = true
     name = "date"
     weight = 10
 
-disableKinds = ["taxonomy"]
-ignoreErrors = ["error-disable-taxonomy"]
 [permalinks]
   posts = "/posts/:slug/"
   tags = "/tags/:slug"
