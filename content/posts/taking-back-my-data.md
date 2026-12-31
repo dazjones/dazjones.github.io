@@ -7,7 +7,7 @@ tags: ["privacy","self-hosting","analogue"]
 
 I used to just let my files drift into "the cloud" without a second thought. It was easy. It was convenient. But lately, things have changed for me. I’m honestly just fed up with the subscription model and the total lack of privacy. I don’t want to pay a monthly fee to rent my own photos for the rest of my life.
 
-So, I decided to [pull the plug](https://northstave.com/posts/what-happened-when-i-cancelled-everything/). I’ve moved my digital life back under my own roof.
+So, I decided to [pull the plug](https://northstave.com/posts/localhost-what-happened-when-i-cancelled-everything/). I’ve moved my digital life back under my own roof.
 
 Google Photos was the first big hurdle. I’ve archived everything onto external drives and switched to a much more intentional system. Now, I use Syncthing to move photos from my phone straight to my NAS and laptop.
 

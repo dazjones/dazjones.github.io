@@ -1,0 +1,12 @@
+<div class="projects-grid">
+  {{ range hugo.Data.projects.items }}
+    {{ $item := . }}
+    {{ with site.GetPage .path }}
+      <article class="project">
+        <span class="project-label">{{ $item.label }}</span>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}<span class="arrow" aria-hidden="true">↗</span></a></h3>
+        {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      </article>
+    {{ end }}
+  {{ end }}
+</div>
