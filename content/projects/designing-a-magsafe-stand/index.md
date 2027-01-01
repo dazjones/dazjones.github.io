@@ -14,13 +14,9 @@ I've recently been experimenting with MeshCore and LoRa radio. As part of that, 
 
 A MagSafe charging stand seemed like a good place to start. I already had a charging puck and wanted something compact that would sit beneath my monitor.
 
-## Design
-
 With some help from ChatGPT, I built a parametric model in OpenSCAD. The design consists of two parts: an upright body that houses the charging puck and a separate foot.
 
 I went through several iterations, adjusting the proportions and geometry before settling on a design I was happy with. I kept both components white, taking inspiration from the simple forms and understated appearance of the MeshCore enclosure.
-
-## Printing
 
 This was only my second project using PETG. I had a new spool of filament but no filament dryer, so I was slightly apprehensive about how it would print.
 
@@ -28,11 +24,9 @@ The foot took three attempts. The first two suffered from poor bed adhesion and 
 
 Overall, I'm pleased with how the PETG has turned out. My next project is already on the printer: a larger enclosure designed to house my Raspberry Pi home server and its associated hardware.
 
-## The result
-
 The finished stand is compact, stable and fits neatly into my existing desk setup. It isn't particularly complicated, nor does it need to be.
 
-I'm enjoying the process of designing objects around my own requirements, particularly as I'm starting to develop a consistent design language across these smaller projects. There's something satisfying about having a collection of useful, everyday objects that you've made yourself.
+I'm enjoying the process of designing objects around my own requirements. There's something satisfying about having a collection of useful, everyday objects that you've made and designed yourself.
 
 {{< figure
     src="magsafe-stand-renders.webp"
