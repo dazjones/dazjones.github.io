@@ -29,6 +29,13 @@ The node is now sitting on an upstairs shelf and, at the time of writing, I've d
 
 Those contacts stretch from Shetland all the way to Ireland. I'm obviously not reaching all of them directly, but I hadn't expected my view of the network to extend quite that far.
 
+{{< figure
+  src="meshcore-node-network.webp"
+  alt="MeshCore network map showing 197 discovered nodes across Scotland, northern England and Ireland."
+  caption="Nodes discovered across the MeshCore network."
+  width="400"
+>}}
+
 ## Improving reception
 
 I'm still using the antenna that came with the Heltec board. I've ordered an alternative 868 MHz antenna and I'm interested to see how it performs.
