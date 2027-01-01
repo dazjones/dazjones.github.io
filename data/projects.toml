@@ -1,10 +1,10 @@
 # Curated links to existing articles. Add project entries here as they are documented.
 [[items]]
+path = "/projects/building-a-meshcore-node"
+label = "MeshCore"
+[[items]]
 path = "/projects/designing-a-magsafe-stand"
 label = "3D Printing"
 [[items]]
 path = "/posts/thinkpad-wwan"
 label = "Hardware"
-[[items]]
-path = "/posts/taking-back-my-data"
-label = "Self-hosting"
