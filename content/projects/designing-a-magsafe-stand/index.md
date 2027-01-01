@@ -18,6 +18,12 @@ With some help from ChatGPT, I built a parametric model in OpenSCAD. The design 
 
 I went through several iterations, adjusting the proportions and geometry before settling on a design I was happy with. I kept both components white, taking inspiration from the simple forms and understated appearance of the MeshCore enclosure.
 
+{{< figure
+    src="magsafe-stand-renders.webp"
+    alt="Front, rear and side views of the MagSafe stand"
+    caption="CAD renders of the MagSafe stand."
+>}}
+
 This was only my second project using PETG. I had a new spool of filament but no filament dryer, so I was slightly apprehensive about how it would print.
 
 The foot took three attempts. The first two suffered from poor bed adhesion and lifting corners, but the third printed successfully after preheating the build plate for five minutes.
@@ -26,19 +32,14 @@ Overall, I'm pleased with how the PETG has turned out. My next project is alread
 
 The finished stand is compact, stable and fits neatly into my existing desk setup. It isn't particularly complicated, nor does it need to be.
 
-I'm enjoying the process of designing objects around my own requirements. There's something satisfying about having a collection of useful, everyday objects that you've made and designed yourself.
-
-{{< figure
-    src="magsafe-stand-renders.webp"
-    alt="Front, rear and side views of the MagSafe stand"
-    caption="CAD renders of the MagSafe stand."
->}}
-
 {{< figure
     src="magsafe-stand.webp"
     alt="The finished white MagSafe stand with the MeshCore enclosure behind it"
     caption="The finished stand on my desk, alongside the MeshCore enclosure that inspired its design."
 >}}
+
+I'm enjoying the process of designing objects around my own requirements. There's something satisfying about having a collection of useful, everyday objects that you've made and designed yourself.
+
 
 {{< figure
     src="nstv-ms01-product-shot.webp"
