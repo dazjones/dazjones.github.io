@@ -43,7 +43,7 @@ Being able to design an enclosure around the hardware I already have is one of t
 
 The Raspberry Pi is still doing exactly what it was doing before. I've not upgraded the hardware or changed any of the services running on it. 
 
-Final bits to do are purchase and attach rubber feet to help with airflow under the enclosure, and install a 3mm LED at the front panel to show power status.
+Final bits to do are purchase and attach rubber feet to help with airflow under the enclosure, and install a 3mm LED at the front panel to show power status. I've put the components in for now, and am monitoring the temperature and ventilation. I'll update the post with photos of the finished product once it's complete.
 
 {{< figure
   src="nstv-hs01-product-shot.webp"
