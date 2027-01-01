@@ -1,14 +1,38 @@
 {{ define "main" }}
+
 <section class="intro">
   <h1>Things I make.<br>Things I learn.</h1>
   <p>Projects and field notes by Darren Jones.</p>
 </section>
+
 <section class="home-section" aria-labelledby="projects-heading">
-  <div class="section-heading"><h2 id="projects-heading">Projects</h2><a href="{{ "projects/" | relURL }}">All projects <span aria-hidden="true">↗</span></a></div>
+
+  <div class="section-heading">
+    <h2 id="projects-heading">Projects</h2>
+    <a href="{{ "projects/" | relURL }}">
+      All projects <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
   {{ partial "projects.html" . }}
+
 </section>
+
 <section class="home-section" aria-labelledby="notes-heading">
-  <div class="section-heading"><h2 id="notes-heading">Field notes</h2><a href="{{ "posts/" | relURL }}">Full archive <span aria-hidden="true">↗</span></a></div>
-  <ul class="notes">{{ range first 6 (where site.RegularPages "Section" "posts") }}{{ partial "note-row.html" . }}{{ end }}</ul>
+
+  <div class="section-heading">
+    <h2 id="notes-heading">Field notes</h2>
+    <a href="{{ "posts/" | relURL }}">
+      Full archive <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
+  <ul class="notes">
+    {{ range first 6 (where site.RegularPages "Section" "posts") }}
+      {{ partial "note-row.html" . }}
+    {{ end }}
+  </ul>
+
 </section>
+
 {{ end }}

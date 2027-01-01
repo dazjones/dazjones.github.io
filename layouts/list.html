@@ -1,17 +1,44 @@
 {{ define "main" }}
+
 <section class="page-intro">
   <h1>{{ if eq .Section "posts" }}Field notes{{ else }}{{ .Title }}{{ end }}</h1>
-  {{ if .Content }}<div class="prose">{{ .Content }}</div>{{ end }}
-</section>
-{{ if eq .Section "projects" }}
-  {{ partial "projects.html" . }}
-  {{ with .RegularPages }}
-    <ul class="notes">{{ range . }}{{ partial "note-row.html" . }}{{ end }}</ul>
+  {{ if .Content }}
+    <div class="prose">{{ .Content }}</div>
   {{ end }}
+</section>
+
+{{ if eq .Section "projects" }}
+
+  {{ partial "projects.html" . }}
+
 {{ else if eq .Kind "taxonomy" }}
-  <ul class="tag-list">{{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }} <span>{{ len .Pages }}</span></a></li>{{ end }}</ul>
+
+  <ul class="tag-list">
+    {{ range .Pages.ByTitle }}
+      <li>
+        <a href="{{ .RelPermalink }}">
+          {{ .LinkTitle }} <span>{{ len .Pages }}</span>
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+
 {{ else }}
-  {{ if eq .Kind "term" }}<p class="archive-filter"><a href="{{ "tags/" | relURL }}">Browse all tags</a></p>{{ end }}
-  <ul class="notes">{{ range .RegularPages }}{{ partial "note-row.html" . }}{{ else }}<li>No posts yet.</li>{{ end }}</ul>
+
+  {{ if eq .Kind "term" }}
+    <p class="archive-filter">
+      <a href="{{ "tags/" | relURL }}">Browse all tags</a>
+    </p>
+  {{ end }}
+
+  <ul class="notes">
+    {{ range .RegularPages }}
+      {{ partial "note-row.html" . }}
+    {{ else }}
+      <li>No posts yet.</li>
+    {{ end }}
+  </ul>
+
 {{ end }}
+
 {{ end }}

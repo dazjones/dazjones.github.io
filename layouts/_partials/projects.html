@@ -1,31 +1,39 @@
+{{ $projects := (where site.RegularPages "Section" "projects").ByDate.Reverse }}
+
+{{ if .IsHome }}
+  {{ $projects = first 3 $projects }}
+{{ end }}
+
 <div class="projects-grid">
-  {{ range hugo.Data.projects.items }}
-    {{ $item := . }}
-    {{ with site.GetPage .path }}
-      {{ $page := . }}
-      <article class="project">
+  {{ range $projects }}
+    {{ $page := . }}
 
-        {{ with .Params.image }}
-          {{ with $page.Resources.GetMatch . }}
-            <a class="project-image" href="{{ $page.RelPermalink }}">
-              <img src="{{ .RelPermalink }}"
-                  alt="{{ $page.Params.imageAlt | default $page.Title }}"
-                  loading="lazy">
-            </a>
-          {{ end }}
-        {{ end }}
+    <article class="project">
 
-        <span class="project-label">{{ $item.label }}</span>
-
-        <h3>
-          <a href="{{ .RelPermalink }}">
-            {{ .Title }}<span class="arrow" aria-hidden="true">↗</span>
+      {{ with .Params.image }}
+        {{ with $page.Resources.GetMatch . }}
+          <a class="project-image" href="{{ $page.RelPermalink }}">
+            <img src="{{ .RelPermalink }}"
+                 alt="{{ $page.Params.imageAlt | default $page.Title }}"
+                 loading="lazy">
           </a>
-        </h3>
+        {{ end }}
+      {{ end }}
 
-        {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      {{ with .Params.category }}
+        <span class="project-label">{{ . }}</span>
+      {{ end }}
 
-      </article>
-    {{ end }}
+      <h3>
+        <a href="{{ .RelPermalink }}">
+          {{ .Title }}<span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </h3>
+
+      {{ with .Description }}
+        <p>{{ . }}</p>
+      {{ end }}
+
+    </article>
   {{ end }}
 </div>

@@ -122,3 +122,8 @@ h1,h2,h3,p { margin:0; }
     background: var(--line);
   }
 }
+@media (min-width: 701px) {
+  .project:nth-child(3n)::after {
+    display: none;
+  }
+}
