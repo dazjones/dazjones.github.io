@@ -37,7 +37,7 @@ I'd still like to get the node back onto my desk eventually. If the new antenna 
 
 I'd need to work out how to get power to it (solar seems to be the best option) and print a suitable weatherproof enclosure. I'm also still getting my head around antenna design and radio propagation, so there's plenty to keep me occupied.
 
-Credit has to go to the folk at [ScotMesh](https://scotmesh.uk/) who have put a huge amount of work into the network across Scotland. If you're interested in getting started with mesh radio, their website is well worth a look.
+Credit has to go to the folk at [ScotMesh](https://scotmesh.net) who have put a huge amount of work into the network across Scotland. If you're interested in getting started with mesh radio, their website is well worth a look.
 
 {{< figure
   src="nstv-mc01-product-shot.webp"
